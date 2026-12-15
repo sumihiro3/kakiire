@@ -43,4 +43,4 @@
 
 - GitHub Actions で署名・公証するとき。証明書(.p12)と API キー(.p8)を Secrets に入れる
 - App Store 版を足すとき
-- 自動更新(Sparkle など)を入れるとき
+- 自動更新(Sparkle など)を入れるとき → ADR 0016 で Sparkle 2 にすると決めた(2026-12-15)
